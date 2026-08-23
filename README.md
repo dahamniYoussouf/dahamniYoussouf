@@ -1,52 +1,86 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:22C55E&height=230&section=header&text=Youssouf%20Dahamni&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Building%20useful%20products%20from%20idea%20to%20deployment&descAlignY=60&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:14B8A6&height=240&section=header&text=Youssouf%20Dahamni&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Salesforce%20CRM%20Consultant%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Information%20Systems&descAlignY=58&animation=fadeIn)
 
-[![Profile views](https://komarev.com/ghpvc/?username=dahamniYoussouf&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge)](https://github.com/dahamniYoussouf)
-[![GitHub followers](https://img.shields.io/github/followers/dahamniYoussouf?label=FOLLOWERS&style=for-the-badge&color=22c55e)](https://github.com/dahamniYoussouf?tab=followers)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dahamni-youssouf/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gy_dahamni@esi.dz)
+[![Profile views](https://komarev.com/ghpvc/?username=dahamniYoussouf&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge)](https://github.com/dahamniYoussouf)
 
 </div>
 
-## Hello, I'm Youssouf 👋
+## Professional profile
 
-I build practical, end-to-end software with a focus on **commerce, delivery, restaurant operations, and management tools**. My repositories span modern web and mobile interfaces, secure backend APIs, real-time services, relational databases, and automated testing.
+I connect **business needs, CRM processes, data, and delivery teams** to turn complex requirements into clear and usable solutions. I currently work as a **CRM Consultant and Salesforce Business Analyst at Levio**, supporting Canadian-market projects across requirements analysis, process design, data quality, UAT, and business–technical coordination.
 
-I enjoy turning complex workflows into products that feel simple, fast, and reliable.
+My engineering background helps me move comfortably between stakeholder conversations and implementation details. Alongside CRM and business analysis, I build practical web, mobile, API, and data-driven products that solve real operational problems.
 
 ```text
-Current focus  →  Full-stack product engineering
-What I build   →  POS, delivery, restaurant, and management platforms
-How I work     →  Useful UX • clean APIs • secure data • measurable reliability
+Primary focus    Salesforce CRM • Business Analysis • Information Systems
+Business value   Clear requirements • reliable data • effective user journeys
+Delivery mindset Discovery → process design → user stories → UAT → improvement
+Current role     CRM Consultant / Salesforce Business Analyst at Levio
 ```
 
-## Technical toolkit
+## Core capabilities
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### CRM & Business Analysis
+- Requirements elicitation
+- Process analysis and modelling
+- User stories and acceptance criteria
+- Stakeholder workshops
+- UAT coordination
+- Customer journey improvement
+
+</td>
+<td width="33%" valign="top">
+
+### Data & Delivery
+- Data quality and validation
+- Functional documentation
+- Business–technical alignment
+- Solution evaluation
+- Agile collaboration
+- Continuous improvement
+
+</td>
+<td width="33%" valign="top">
+
+### Engineering
+- Full-stack applications
+- REST APIs and integrations
+- Relational databases
+- Authentication and testing
+- Real-time services
+- Web and mobile delivery
+
+</td>
+</tr>
+</table>
+
+## Technology toolkit
 
 <div align="center">
 
+![Salesforce](https://img.shields.io/badge/Salesforce-0F172A?style=for-the-badge&logo=salesforce&logoColor=00A1E0)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
-![Dart](https://img.shields.io/badge/Dart-0F172A?style=for-the-badge&logo=dart&logoColor=0175C2)
-![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6)
-
-![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=node.js&logoColor=5FA04E)
 ![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
 ![Redis](https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=FF4438)
-![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=DD2C00)
-![Socket.io](https://img.shields.io/badge/Socket.io-0F172A?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 ![Jest](https://img.shields.io/badge/Jest-0F172A?style=for-the-badge&logo=jest&logoColor=C21325)
 
 </div>
 
-## Selected work
+## Selected engineering work
 
 <table>
 <tr>
@@ -54,7 +88,7 @@ How I work     →  Useful UX • clean APIs • secure data • measurable reli
 
 ### 🚚 [Tawssil Backend](https://github.com/dahamniYoussouf/tawssilbackyou)
 
-A full-featured restaurant and delivery backend with authentication, validation, rate limiting, real-time communication, notifications, caching, database tooling, and printer integrations.
+Restaurant and delivery backend covering authentication, validation, rate limiting, real-time communication, notifications, caching, database tooling, tests, and printer integrations.
 
 `Node.js` `Express` `PostgreSQL` `Redis` `Socket.IO` `Firebase` `Jest`
 
@@ -63,9 +97,9 @@ A full-featured restaurant and delivery backend with authentication, validation,
 
 ### 🧾 [POS Tawssil](https://github.com/dahamniYoussouf/pos-tawssil)
 
-A multi-platform point-of-sale project combining web technologies with Dart/Flutter components for restaurant and delivery workflows.
+Multi-platform point-of-sale solution supporting restaurant and delivery workflows through web and Flutter components.
 
-`HTML` `TypeScript` `JavaScript` `Dart` `CSS`
+`TypeScript` `JavaScript` `Dart` `Flutter` `HTML` `CSS`
 
 </td>
 </tr>
@@ -74,7 +108,7 @@ A multi-platform point-of-sale project combining web technologies with Dart/Flut
 
 ### 🎓 [School Management System](https://github.com/dahamniYoussouf/school-management-system)
 
-A management application built with a Python core and a browser-based interface to support day-to-day school workflows.
+Management application with a Python core and browser interface designed around practical day-to-day school operations.
 
 `Python` `HTML` `JavaScript` `CSS`
 
@@ -83,7 +117,7 @@ A management application built with a Python core and a browser-based interface 
 
 ### ✨ [Interactive Portfolio](https://github.com/dahamniYoussouf/plus100app)
 
-A responsive portfolio experience with smooth motion, reusable sections, and a modern component-driven UI.
+Responsive portfolio with reusable components, structured content, smooth motion, and a modern interface.
 
 `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion`
 
@@ -91,32 +125,33 @@ A responsive portfolio experience with smooth motion, reusable sections, and a m
 </tr>
 </table>
 
-## What I bring to a project
+## Experience at a glance
 
-- **End-to-end ownership** — from responsive interfaces to API, data, and integrations.
-- **Product-minded engineering** — software designed around real operational workflows.
-- **Reliable foundations** — authentication, validation, rate limiting, tests, caching, and database performance.
-- **Cross-platform thinking** — experience across web, mobile, and hardware-connected environments.
+- **Levio — CRM Consultant / Salesforce Business Analyst** · March 2024–Present  
+  Canadian-market CRM projects: requirements, processes, data quality, UAT, customer journeys, and coordination across business and technical teams.
+- **EADN — Business Analyst** · October 2022–July 2025  
+  Requirements analysis, functional documentation, process improvement, stakeholder alignment, solution validation, testing support, and reporting for public-sector projects.
+- **ESI Algiers — State Engineer / Master-level Computer Science graduate**  
+  Integrated five-year curriculum with a specialization in Information Systems.
 
 ## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dahamniYoussouf&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=22C55E&text_color=E2E8F0&rank_icon=github" alt="Youssouf's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dahamniYoussouf&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&langs_count=6" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=dahamniYoussouf&hide_border=true&background=0F172A&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dahamniYoussouf&show_icons=true&hide_border=true&bg_color=0F172A&title_color=60A5FA&icon_color=2DD4BF&text_color=E2E8F0&rank_icon=github" alt="Youssouf Dahamni GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dahamniYoussouf&layout=compact&hide_border=true&bg_color=0F172A&title_color=60A5FA&text_color=E2E8F0&langs_count=6" alt="Most used languages" />
 
 </div>
 
-## Let's build something useful
+## Open to collaboration
 
-I'm interested in ambitious products where thoughtful engineering can simplify real work. Explore my repositories, follow my progress, or open a discussion on one of my projects.
+I am interested in opportunities where **CRM, business analysis, information systems, data quality, and product delivery** come together to improve real business processes. I am also exploring responsible AI adoption in CRM and its organizational impact.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Explore_my_work-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dahamniYoussouf?tab=repositories)
+[![Explore repositories](https://img.shields.io/badge/Explore_my_repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dahamniYoussouf?tab=repositories)
+[![Let's connect](https://img.shields.io/badge/Let's_connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dahamni-youssouf/)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,50:0EA5E9,100:0F172A&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:2563EB,100:0F172A&height=120&section=footer)
 
 </div>
