@@ -125,6 +125,12 @@ Responsive portfolio with reusable components, structured content, smooth motion
 </tr>
 </table>
 
+### 🍽️ [Restaurant API](https://github.com/dahamniYoussouf/repoforai)
+
+A focused API project demonstrating secure authentication, PostgreSQL persistence, real-time features, automated tests, and Swagger documentation. It complements the larger delivery platform by presenting the backend architecture in a smaller, easier-to-review repository.
+
+`JavaScript` `Node.js` `PostgreSQL` `Real-time` `Testing` `Swagger`
+
 ## Experience at a glance
 
 - **Levio — CRM Consultant / Salesforce Business Analyst** · March 2024–Present  
