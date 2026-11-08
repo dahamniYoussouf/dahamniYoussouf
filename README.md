@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:14B8A6&height=240&section=header&text=Youssouf%20Dahamni&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Salesforce%20CRM%20Consultant%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Information%20Systems&descAlignY=58&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:14B8A6&height=240&section=header&text=Youssouf%20Dahamni&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Salesforce%20Developer%20%E2%80%A2%20CRM%20Consultant%20%E2%80%A2%20Marketing%20Cloud&descAlignY=58&animation=fadeIn)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dahamni-youssouf/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gy_dahamni@esi.dz)
@@ -10,16 +10,29 @@
 
 ## Professional profile
 
-I connect **business needs, CRM processes, data, and delivery teams** to turn complex requirements into clear and usable solutions. I currently work as a **CRM Consultant and Salesforce Business Analyst at Levio**, supporting Canadian-market projects across requirements analysis, process design, data quality, UAT, and business–technical coordination.
+I am a **Salesforce Developer and CRM Consultant based in Algeria**, working with **Levio/SOLJIT** on Canadian-market projects. I connect business requirements with hands-on implementation across **Marketing Cloud Engagement, Account Engagement (Pardot), and Salesforce Core**.
 
-My engineering background helps me move comfortably between stakeholder conversations and implementation details. Alongside CRM and business analysis, I build practical web, mobile, API, and data-driven products that solve real operational problems.
+My work includes bilingual preference centres and landing pages, **Apex REST integrations, consent synchronisation, SQL segmentation, and marketing automation**. I also contribute to Agentforce, Data Cloud, and CRM Analytics projects. My business-analysis background helps me understand what a solution needs to accomplish before building it. Alongside Salesforce, I build practical web, mobile, and API products.
 
 ```text
-Primary focus    Salesforce CRM • Business Analysis • Information Systems
-Business value   Clear requirements • reliable data • effective user journeys
-Delivery mindset Discovery → process design → user stories → UAT → improvement
-Current role     CRM Consultant / Salesforce Business Analyst at Levio
+Primary focus    Salesforce development • Marketing Cloud • CRM integrations
+Technical tools  Apex • Flow • REST APIs • AMPscript • SSJS • SQL • SOQL
+Delivery mindset Requirements → implementation → testing → release
+Location         Algeria • Open to remote and international collaboration
 ```
+
+## Salesforce delivery experience
+
+Selected examples from my professional work, described without publishing client code or data:
+
+- **Preference-centre integration:** bilingual CloudPages with AMPscript and SSJS, Apex REST synchronisation between Marketing Cloud and Financial Services Cloud, consent handling, and SQL segmentation.
+- **Account Engagement integration:** an Apex-based API connector linking marketing automation with Salesforce workflows.
+- **Marketing automation migration:** contribution to a HubSpot-to-Account Engagement migration, including marketing assets and automation setup.
+- **Delivery quality:** Apex unit tests, API and browser testing, Git, and Salesforce CLI.
+
+These are summaries of client delivery experience, not open-source repositories. The public projects below demonstrate my separate full-stack work.
+
+**Latest certification:** Salesforce Certified MuleSoft Integration Foundations — earned November 2026. Additional Salesforce credentials are listed on [my LinkedIn profile](https://www.linkedin.com/in/dahamni-youssouf/details/certifications/).
 
 ## Core capabilities
 
@@ -50,6 +63,9 @@ Current role     CRM Consultant / Salesforce Business Analyst at Levio
 <td width="33%" valign="top">
 
 ### Engineering
+- Apex and Salesforce Flow
+- AMPscript and SSJS
+- SQL and SOQL
 - Full-stack applications
 - REST APIs and integrations
 - Relational databases
@@ -133,9 +149,9 @@ A focused API project demonstrating secure authentication, PostgreSQL persistenc
 
 ## Experience at a glance
 
-- **Levio — CRM Consultant / Salesforce Business Analyst** · March 2024–Present  
-  Canadian-market CRM projects: requirements, processes, data quality, UAT, customer journeys, and coordination across business and technical teams.
-- **EADN — Business Analyst** · October 2022–July 2025  
+- **Levio — Salesforce CRM consulting and development** · March 2024–Present
+  Marketing Cloud, Account Engagement, Apex/API integrations, customer journeys, requirements, data quality, and UAT for Canadian-market projects.
+- **EADN — Business Analyst** · September 2022–June 2025
   Requirements analysis, functional documentation, process improvement, stakeholder alignment, solution validation, testing support, and reporting for public-sector projects.
 - **ESI Algiers — State Engineer / Master-level Computer Science graduate**  
   Integrated five-year curriculum with a specialization in Information Systems.
@@ -151,7 +167,7 @@ A focused API project demonstrating secure authentication, PostgreSQL persistenc
 
 ## Open to collaboration
 
-I am interested in opportunities where **CRM, business analysis, information systems, data quality, and product delivery** come together to improve real business processes. I am also exploring responsible AI adoption in CRM and its organizational impact.
+I am interested in **Salesforce development, Marketing Cloud, CRM integration, and technical consulting** opportunities. I bring both implementation experience and business-analysis skills, and I am also exploring responsible AI adoption in CRM and its organizational impact.
 
 <div align="center">
 
